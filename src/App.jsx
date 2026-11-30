@@ -252,8 +252,8 @@ function App() {
 
   
 <a
-  href="/Rafik_Resume.pdf"
-  download="Rafik_Shaik_Resume.pdf"
+  href="/Rafik_Full_Stack_Resume.pdf"
+  download="Rafik_Full_Stack_Resume.pdf"
   className="btn primary-btn resume-btn"
 >
   Download Resume ↓
