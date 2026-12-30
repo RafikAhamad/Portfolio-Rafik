@@ -24,31 +24,19 @@ export function Projects() {
                 e.currentTarget.style.setProperty("--ry", "0deg");
               }}
             >
-              <a
-                className="project__preview"
-                href={p.live}
-                target="_blank"
-                rel="noreferrer"
-                aria-label={`Open ${p.name} live`}
-              >
-                <div className="browser">
-                  <div className="browser__bar">
-                    <span />
-                    <span />
-                    <span />
-                    <em>{p.live.replace("https://", "").replace(/\/$/, "")}</em>
-                  </div>
-                  <div className="browser__screen">
-                    <span className="browser__title">{p.name}</span>
-                    <span className="browser__kind">{p.kind}</span>
-                    <div className="browser__blocks">
-                      <i />
-                      <i />
-                      <i />
-                    </div>
-                  </div>
+              <div className="project__preview">
+                <div className="project__gallery" role="group" aria-label={`${p.name} screenshots`}>
+                  {p.images.map((image, index) => (
+                    <img
+                      key={image}
+                      src={image}
+                      alt={`${p.name} screenshot ${index + 1}`}
+                      loading="lazy"
+                    />
+                  ))}
                 </div>
-              </a>
+              </div>
+
               <div className="project__body">
                 <span className="project__num">0{i + 1}</span>
                 <p className="project__kind">{p.kind}</p>

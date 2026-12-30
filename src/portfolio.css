@@ -819,3 +819,74 @@ body {
   width: 150px;  /* was 112px */
   height: 150px; /* was 112px */
 }
+/* --------------Project */
+
+.project__gallery {
+  display: flex;
+  aspect-ratio: 16 / 10;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+
+.project__gallery img {
+  display: block;
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  scroll-snap-align: start;
+}
+
+
+.project__gallery {
+  display: flex;
+  aspect-ratio: 16 / 10;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+
+  /* Hide scrollbar by default */
+  scrollbar-width: none;
+}
+
+/* Chrome, Edge and Safari */
+.project__gallery::-webkit-scrollbar {
+  height: 0;
+}
+
+/* Show scrollbar when hovering over the gallery */
+.project__gallery:hover {
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) var(--surface);
+}
+
+.project__gallery:hover::-webkit-scrollbar {
+  height: 6px;
+}
+
+.project__gallery:hover::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+
+.project__gallery:hover::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 10px;
+}
+
+.project__gallery img {
+  display: block;
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  scroll-snap-align: start;
+}

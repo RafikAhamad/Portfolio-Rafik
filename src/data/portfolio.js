@@ -120,6 +120,12 @@ export const projects = [
     live: "https://fastfood-frontend.netlify.app/",
     code: "https://github.com/RafikAhamad/FastFood",
     accent: "a",
+    images: [
+      "/projects/FastFood/fast-food-1.jpg",
+      "/projects/FastFood/fast-food-2.jpg",
+      "/projects/FastFood/fast-food-3.jpg",
+    ],
+
   },
   {
     name: "MovieCone",
@@ -136,6 +142,13 @@ export const projects = [
     live: "https://moviecone.netlify.app/",
     code: "https://github.com/RafikAhamad/movieClone",
     accent: "b",
+    // Inside the MovieCone project object:
+    images: [
+      "/projects/MovieCone/moviecone-1.jpg",
+      "/projects/MovieCone/moviecone-2.jpg",
+      "/projects/MovieCone/moviecone-3.jpg",
+    ],
+
   },
 ];
 export const education = [
